@@ -1,0 +1,6 @@
+{
+  "name": "Highlight Stitches — Lagos Runway",
+  "description": "Interactive 3D runway lookbook and bespoke styling studio for Highlight Stitches, a contemporary Lagos clothing brand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
